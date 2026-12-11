@@ -8,7 +8,6 @@ const leftPoints = [
 ];
 
 const rightPoints = [
-  const rightPoints = [
   "Relevant opportunities researched around your experience, skills and career goals.",
   "Every identified vacancy is screened through research into the company's activities and the role's responsibilities against halal employment principles.",
   "Strategic networking, personalised preparation and coordinated career support.",
