@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MessageSquare, ArrowUpRight } from 'lucide-react';
+import { Mail, MessageCircle, MessageSquare, ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '../config/site';
 
 export const Contact: React.FC = () => {
@@ -46,27 +46,29 @@ export const Contact: React.FC = () => {
             </div>
           </a>
 
-          {/* Phone Card */}
+          {/* WhatsApp Card */}
           <a
-            href={siteConfig.contact.tel}
+            href="https://wa.me/message/GE5QSPZHDIGJL1"
+            target="_blank"
+            rel="noopener noreferrer"
             className="contact-card group bg-[#F7F9FC] hover:bg-white border border-[#E5EAF0] hover:border-[#17A6A0]/50 rounded-2xl p-6 sm:p-8 transition-all duration-300 hover:shadow-lg flex flex-col justify-between"
           >
             <div>
               <div className="w-12 h-12 rounded-xl bg-[#17A6A0]/10 text-[#17A6A0] flex items-center justify-center mb-6 group-hover:scale-105 transition-transform">
-                <Phone className="w-6 h-6" />
+                <MessageCircle className="w-6 h-6" />
               </div>
               <span className="text-xs font-semibold uppercase tracking-wider text-[#526477]">
-                Official Telephone
+                Official WhatsApp
               </span>
               <h3 className="text-xl font-bold text-[#152D46] mt-1 mb-2 group-hover:text-[#17A6A0] transition-colors">
                 {siteConfig.contact.phoneDisplay}
               </h3>
               <p className="text-sm text-[#526477] leading-relaxed">
-                For direct telephone enquiries.
+                For direct enquiries and career support via WhatsApp.
               </p>
             </div>
             <div className="mt-6 pt-4 border-t border-[#E5EAF0] flex items-center justify-between text-sm font-semibold text-[#087871]">
-              <span>Place a call</span>
+              <span>Chat on WhatsApp</span>
               <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </div>
           </a>
