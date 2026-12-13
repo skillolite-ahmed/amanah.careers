@@ -25,19 +25,15 @@ export const siteConfig = {
     phoneDisplay: '+91 9707146758',
     mailto: 'mailto:founder@amanahcareers.com',
     tel: 'tel:+919707146758',
+    whatsapp: 'https://wa.me/message/GE5QSPZHDIGJL1',
   },
 
   // Navigation Links
   navItems: [
-    { label: 'Our Purpose', href: '#purpose' },
-    { label: 'Our Services', href: '#approach' },
-    { label: 'Halal Screening', href: '#halal-screening' },
-    { label: 'Our Process', href: '#values' },
-    { label: 'Who We Help', href: '#audience' },
-    { label: 'Right Fit', href: '#right-fit' },
+    { label: 'About Us', href: '#purpose' },
+    { label: 'Services', href: '#approach' },
+    { label: 'How It Works', href: '#values' },
     { label: 'Payment Model', href: '#payment-model' },
-    { label: 'Our Principles', href: '#ethics' },
-    { label: 'Contact', href: '#contact' },
   ] as NavItem[],
 
   // Brand Color Palette (Hex Codes)
