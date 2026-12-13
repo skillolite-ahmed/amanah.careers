@@ -7,8 +7,7 @@ export function Hero() {
       <div className="hero-copy">
         <div className="hero-badges"><span className="eyebrow teal"><span className="status-dot"/> Early access</span><span className="eyebrow">IT &amp; technology</span></div>
         <h1>Advance Your Career.<br/><span>Stay True to Your Values.</span></h1>
-        <p className="hero-lead">Personalised career support for IT professionals seeking halal employment and meaningful career growth.</p>
-        <p className="eligibility">For professionals with 5+ years of total work experience.</p>
+        <p className="hero-lead">Personalised halal-focused career support for IT professionals with <strong className="experience-highlight">3+ years of total professional work experience.</strong></p>
         <div className="hero-trust"><span><ShieldCheck size={18} aria-hidden="true"/> No upfront payment to begin</span><span><Users size={18} aria-hidden="true"/> Personalised human support</span></div>
         <div className="hero-actions"><ApplyLink/><a className="button button-secondary" href="#values">See How It Works <ArrowDown size={17} aria-hidden="true"/></a></div>
       </div>

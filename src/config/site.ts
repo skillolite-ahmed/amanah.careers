@@ -10,7 +10,7 @@ export const siteConfig = {
   status: 'EARLY ACCESS',
   introLabel: 'PERSONALISED CAREER SUPPORT',
   description:
-    'Personalised halal-focused career support for IT professionals with 5+ years of experience. Relevant opportunity research, strategic networking and career-search preparation. Open to everyone.',
+    'Personalised halal-focused career support for IT professionals with 3+ years of total professional work experience. Relevant opportunity research, strategic networking and career-search preparation. Open to everyone.',
   
   // Official Two Distinct Form Destinations
   forms: {
