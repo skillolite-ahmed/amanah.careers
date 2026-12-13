@@ -1,17 +1,13 @@
-import { MessageCircle, ShieldCheck, ArrowUpRight } from 'lucide-react';
+import { MessageCircle, ArrowUpRight } from 'lucide-react';
 import { siteConfig } from '../config/site';
 import { ApplyLink } from './Shared';
-const milestones = [
-  { label: 'Getting Started', title: 'No Upfront Payment', detail: 'No payment is required to begin your career support.' },
-  { label: 'First Qualifying Interview', title: 'Agreed Contribution', detail: 'A pre-agreed contribution becomes payable after your first qualifying interview occurs.' },
-  { label: 'Successful Hiring', title: 'Remaining Service Fee', detail: 'The remaining agreed fee becomes payable only after you are successfully hired.' },
-];
 export function Payment() {
-  return <section id="payment-model" className="section payment-section">
-    <div className="container">
-      <header className="section-heading centered"><span className="eyebrow teal">Transparent payment model</span><h2>Your Progress Comes First.</h2><p className="section-lead">Fees are linked to agreed milestones, not paid upfront.</p></header>
-      <div className="payment-grid">{milestones.map(({label,title,detail},i)=><article key={label} className="payment-card"><span className="payment-label">0{i+1} · {label}</span><h3>{title}</h3><p>{detail}</p></article>)}</div>
-      <div className="payment-note"><ShieldCheck size={23} aria-hidden="true"/><p>Exact fees, qualifying interview conditions, payment triggers and exceptions are agreed before you join. We do not guarantee interviews, job offers or specific hiring outcomes.</p></div>
+  return <section id="payment-model" className="section payment-section" aria-labelledby="payment-heading">
+    <div className="container centered narrow">
+      <span className="eyebrow teal">Payment Transparency</span>
+      <h2 id="payment-heading">Start Without an Upfront Payment.</h2>
+      <p className="section-lead">Begin your career-support journey without any initial financial commitment.</p>
+      <p className="payment-terms">Any applicable service fees and payment terms are communicated transparently and agreed upon before you proceed.</p>
     </div>
   </section>;
 }
