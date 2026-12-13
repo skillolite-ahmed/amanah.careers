@@ -14,11 +14,8 @@ export function Purpose() {
         <div className="founder-copy">
           <p className="founder-kicker">A note from the founder</p>
           <h3 id="founder-note-title">A More Thoughtful Approach to Career Growth</h3>
-          <p>I'm Ahmed Suhail, founder of Amanah Careers.</p>
-          <p>Over the past year and a half, I've been researching how professionals can approach their job search more strategically, identify relevant opportunities and build meaningful professional connections.</p>
-          <p>My own experience made me realise how challenging it can be to pursue career growth while staying true to Islamic values.</p>
-          <p>That inspired me to start Amanah Careers. Today, our team is dedicated to identifying opportunities aligned with professionals' experience and career goals, while carefully screening every vacancy against halal employment principles.</p>
-          <p>Our aim is to make the career-search journey more informed, focused and manageable without losing sight of earning a halal livelihood.</p>
+          <p>I'm Ahmed Suhail, founder of Amanah Careers. Over the past year and a half, I've been learning and researching how professionals can approach their job search more strategically, identify relevant opportunities and build meaningful professional connections.</p>
+          <p>Through my own experience, I realised how challenging career growth can be while staying true to Islamic values. That inspired me to start Amanah Careers. Today, our team works to identify opportunities that match professionals' experience and career goals, carefully screen every vacancy against halal employment principles and provide personalised career support. Our aim is to make the job-search journey more focused and manageable without losing sight of earning a halal livelihood.</p>
           <div className="founder-signature"><strong>Ahmed Suhail</strong><span>Founder, Amanah Careers</span></div>
         </div>
       </article>
