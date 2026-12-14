@@ -28,6 +28,11 @@ export const siteConfig = {
     whatsapp: 'https://wa.me/message/GE5QSPZHDIGJL1',
   },
 
+  social: {
+    founderLinkedIn: 'https://www.linkedin.com/in/ahmed-suhail765',
+    companyLinkedIn: 'https://www.linkedin.com/company/aagoi/',
+  },
+
   // Navigation Links
   navItems: [
     { label: 'About Us', href: '#purpose' },
