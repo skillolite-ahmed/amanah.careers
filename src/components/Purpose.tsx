@@ -1,3 +1,6 @@
+import { siteConfig } from '../config/site';
+import { LinkedInMark } from './Shared';
+
 export function Purpose() {
   return <section id="purpose" className="section purpose-section">
     <div className="container">
@@ -16,7 +19,7 @@ export function Purpose() {
           <h3 id="founder-note-title">A More Thoughtful Approach to Career Growth</h3>
           <p>I'm Ahmed Suhail, founder of Amanah Careers. Over the past year and a half, I've been researching how professionals can approach their job search more strategically, find relevant opportunities and build meaningful connections.</p>
           <p>I started Amanah Careers because I believe career growth should go hand in hand with earning a halal livelihood. Today, our team works to identify relevant opportunities, carefully screen every vacancy against halal employment principles and provide personalised career support.</p>
-          <div className="founder-signature"><strong>Ahmed Suhail</strong><span>Founder, Amanah Careers</span></div>
+          <div className="founder-signature"><div className="founder-signature-name"><strong>Ahmed Suhail</strong><span>Founder, Amanah Careers</span></div><a className="social-icon" href={siteConfig.social.founderLinkedIn} target="_blank" rel="noopener noreferrer" aria-label="Ahmed Suhail on LinkedIn (opens in a new tab)"><LinkedInMark/></a></div>
         </div>
       </article>
       <p className="fine-print centered purpose-values">Honesty · Integrity · Fairness · Accountability</p>
