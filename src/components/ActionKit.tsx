@@ -296,7 +296,7 @@ function OutreachPreview() {
 }
 
 export function ActionKit() {
-  const [active, setActive] = useState<Tab>('resume');
+  const [active, setActive] = useState<Tab>('screening');
   const [visible, setVisible] = useState(false);
   const [revision, setRevision] = useState(0);
 
