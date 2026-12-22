@@ -102,13 +102,13 @@
 
 /* Homepage — a prominent job-search task immediately after the existing hero. */
 .hero-section{padding-bottom:clamp(1.5rem,3vw,2.5rem)}
-.home-jobs-section{background:radial-gradient(ellipse at 15% 10%,#102f2c 0%,transparent 70%),var(--base);padding:0 0 clamp(2.3rem,4vw,3.5rem);scroll-margin-top:82px}
+.home-jobs-section{background:radial-gradient(ellipse at 15% 10%,#102f2c 0%,transparent 70%),var(--base);padding:clamp(1.25rem,2.5vw,2rem) 0;scroll-margin-top:82px}
 .home-jobs-panel{background:linear-gradient(135deg,#1c3444,#112533 58%,#112c2c);border:1px solid #55d8b064;border-radius:1.15rem;padding:clamp(1.15rem,2.7vw,2rem);box-shadow:0 12px 34px #0004,inset 0 1px 0 #ffffff0b}
-.home-jobs-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1.2rem}
+.home-jobs-heading{position:relative;text-align:center;padding-inline:3rem;margin-bottom:1.2rem}
 .home-jobs-heading h2{font-size:clamp(1.6rem,3vw,2.35rem);line-height:1.16;letter-spacing:-.035em}
 .home-jobs-heading h2 span{color:var(--emerald)}
 .home-jobs-heading p{margin-top:.5rem;color:var(--body);font-size:.94rem;line-height:1.55}
-.home-jobs-heading-icon{color:var(--emerald);flex-shrink:0;margin-top:.25rem}
+.home-jobs-heading-icon{position:absolute;top:.25rem;right:0;color:var(--emerald)}
 .home-jobs-form{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) auto;gap:.85rem;align-items:end}
 .home-jobs-field{display:flex;flex-direction:column;gap:.4rem;min-width:0}
 .home-jobs-field>span{font-size:.82rem;font-weight:600;color:var(--body)}
@@ -128,6 +128,6 @@
 .jobs-search-main{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:.85rem}
 .jobs-directory-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){.home-jobs-form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.home-jobs-submit{grid-column:1/-1}}
-@media(max-width:600px){.hero-section{padding-top:1.65rem;padding-bottom:1.35rem}.hero-badges{margin-bottom:.8rem}.hero-copy h1{font-size:clamp(2rem,8.1vw,2.8rem)}.hero-lead{font-size:1rem;margin:.8rem 0 .65rem}.hero-trust{margin:.8rem 0 1rem}.hero-actions{gap:.5rem}.hero-actions .button{min-height:45px;font-size:.86rem;padding:.65rem .9rem}.home-jobs-section{padding-bottom:1.75rem}.home-jobs-heading{margin-bottom:.9rem;gap:.6rem}.home-jobs-heading-icon{width:26px;height:26px}.home-jobs-heading p{font-size:.85rem}.home-jobs-form{grid-template-columns:1fr;gap:.65rem}.home-jobs-input{min-height:48px}.home-jobs-input input{min-height:46px;font-size:.88rem}.home-jobs-submit{min-height:48px}.home-jobs-bottom{margin-top:.7rem}.home-jobs-browse{width:100%;min-height:45px;font-size:.84rem;padding:.55rem .65rem}.jobs-search-main,.jobs-directory-filters{grid-template-columns:1fr}.jobs-directory-filters{gap:.65rem}.jobs-directory-hero{padding:1.4rem 0 1.6rem}}
+@media(max-width:600px){.hero-section{padding-top:1.65rem;padding-bottom:1.35rem}.hero-badges{margin-bottom:.8rem}.hero-copy h1{font-size:clamp(2rem,8.1vw,2.8rem)}.hero-lead{font-size:1rem;margin:.8rem 0 .65rem}.hero-trust{margin:.8rem 0 1rem}.hero-actions{gap:.5rem}.hero-actions .button{min-height:45px;font-size:.86rem;padding:.65rem .9rem}.home-jobs-section{padding:1.1rem 0}.home-jobs-heading{margin-bottom:.9rem;padding-inline:0}.home-jobs-heading-icon{display:none}.home-jobs-heading p{font-size:.85rem}.home-jobs-form{grid-template-columns:1fr;gap:.65rem}.home-jobs-input{min-height:48px}.home-jobs-input input{min-height:46px;font-size:.88rem}.home-jobs-submit{min-height:48px}.home-jobs-bottom{margin-top:.7rem}.home-jobs-browse{width:100%;min-height:45px;font-size:.84rem;padding:.55rem .65rem}.jobs-search-main,.jobs-directory-filters{grid-template-columns:1fr}.jobs-directory-filters{gap:.65rem}.jobs-directory-hero{padding:1.4rem 0 1.6rem}}
 
 .desktop-navigation a[href="/jobs"]{font-size:.92rem;color:#087871;font-weight:800;background:#17a6a015;border:1px solid #17a6a036;border-radius:.5rem;padding:.55rem .75rem}.desktop-navigation a[href="/jobs"]:hover{background:#17a6a024}.mobile-drawer>a[href="/jobs"]{background:#17a6a010;color:#087871;font-weight:800}
