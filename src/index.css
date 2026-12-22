@@ -81,3 +81,6 @@ a{color:inherit;text-decoration:none} button{font:inherit;cursor:pointer} img{di
 .founder-signature{flex-direction:row;align-items:center;justify-content:space-between;gap:.75rem}.founder-signature-name{display:flex;flex-direction:column;gap:.15rem;min-width:0}.social-icon{color:var(--sky);display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;border-radius:.6rem;border:1px solid var(--border);flex-shrink:0;transition:border-color .15s,background .15s}.social-icon:hover{border-color:var(--sky);background:#60aade1f}.footer-social{margin-top:.55rem}
 @media(max-width:767px){.founder-copy p:not(.founder-kicker){font-size:17px;line-height:1.65}.service-card p,.step-card p{font-size:1rem}.service-specialties{gap:.5rem}.service-specialties span{flex-direction:column;text-align:center;font-size:.75rem}}
 .footer-contact .footer-social{align-self:flex-start;display:inline-flex;min-height:42px;justify-content:center}
+
+.hero-job-links{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:center}
+@media(min-width:1024px){.hero-job-links{justify-content:flex-start}}

@@ -5,14 +5,19 @@ import { ActionKit } from './components/ActionKit';
 import { Approach } from './components/Approach';
 import { Values } from './components/Values';
 import { Payment, EarlyAccess } from './components/EarlyAccess';
+import { JobsPage } from './jobs/JobPages';
 import { Footer } from './components/Footer';
 
 export default function App() {
+  const route = window.location.pathname.replace(/\/+$|^\/+/, '');
+  const isJobs = route === 'jobs' || route.startsWith('jobs/');
+  const jobId = route.startsWith('jobs/') ? route.slice(5) : undefined;
   return (
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Navbar />
-      <main id="main-content" data-amanah-release="v3-cleanup">
+      <main id="main-content" data-amanah-release="v4-jobs-directory">
+        {isJobs ? <JobsPage id={jobId} /> : <>
         <Hero />
         <Purpose />
         <Approach />
@@ -20,6 +25,7 @@ export default function App() {
         <Values />
         <Payment />
         <EarlyAccess />
+        </>}
       </main>
       <Footer />
     </>
