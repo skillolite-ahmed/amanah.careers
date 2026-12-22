@@ -12,6 +12,7 @@ export interface Job {
   summary: string;
   responsibilities: string[];
   applicationUrl: string;
+  applicationKind: 'official_detail'|'official_listing'|'company_linkedin';
   referenceId: string;
   verifiedOn: string;
   applicationCheckedOn: string;
