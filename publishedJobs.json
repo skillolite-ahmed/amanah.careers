@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "ltts-1371802266",
+    "title": "Android Developer",
+    "company": {
+      "id": "ltts",
+      "name": "L&T Technology Services",
+      "website": "https://www.ltts.com/",
+      "industry": "Engineering and technology services",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 4,
+    "experienceMax": 8,
+    "category": "Mobile Development",
+    "skills": [
+      "C",
+      "Android HAL",
+      "Multimedia"
+    ],
+    "summary": "Develop Android hardware abstraction and multimedia frameworks.",
+    "responsibilities": [
+      "Support Android HAL development",
+      "Work on multimedia framework components",
+      "Debug software across hardware interfaces"
+    ],
+    "applicationUrl": "https://jobs.ltts.com/job/Bangalore-Android-Developer/1371802266/",
+    "applicationKind": "official_detail",
+    "referenceId": "1371802266",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-2022746",
+    "title": "Android Framework Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 2,
+    "experienceMax": 6,
+    "category": "Mobile Development",
+    "skills": [
+      "Java",
+      "C++",
+      "Android Framework",
+      "System Server"
+    ],
+    "summary": "Develop native Android platform services. The listing headline indicates 3–6 years; its detailed description mentions 2–6 years. Confirm the experience requirement with the employer.",
+    "responsibilities": [
+      "Customise and extend system services",
+      "Support Android system modules and debugging",
+      "Optimise platform performance"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=2022746&job=senior-engineer-app-f-w-and-mw-android",
+    "applicationKind": "official_detail",
+    "referenceId": "2022746",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "tata-4495571964",
+    "title": "Automotive Control Software Interface Engineer",
+    "company": {
+      "id": "tata-technologies",
+      "name": "Tata Technologies",
+      "website": "https://www.tatatechnologies.com/",
+      "industry": "Product engineering and digital transformation",
+      "logo": ""
+    },
+    "location": "Bengaluru / Pune / Coimbatore",
+    "experienceMin": 3,
+    "experienceMax": 5,
+    "category": "Automotive Technology",
+    "skills": [
+      "MATLAB",
+      "Simulink",
+      "AUTOSAR",
+      "HIL",
+      "Embedded Software"
+    ],
+    "summary": "Develop and validate automotive engine-control software.",
+    "responsibilities": [
+      "Develop model-based software",
+      "Support automotive diagnostics and control software",
+      "Perform validation and integration"
+    ],
+    "applicationUrl": "https://in.linkedin.com/jobs/view/control-sw-interface-engineer-%E2%80%93-automotive-at-tata-technologies-4495571964",
+    "applicationKind": "company_linkedin",
+    "referenceId": "4495571964",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221992",
+    "title": "Automotive HIL Simulation Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Automotive Technology",
+    "skills": [
+      "C++",
+      "Linux",
+      "HIL",
+      "Radar",
+      "Camera"
+    ],
+    "summary": "Develop hardware-in-the-loop environments for automotive simulation. The listing headline indicates 3–6 years; the detailed description indicates 2–5 years preferred. Confirm the experience requirement with the employer.",
+    "responsibilities": [
+      "Maintain HIL simulation environments",
+      "Integrate radar and camera components",
+      "Support build and validation workflows"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers?country=ind",
+    "applicationKind": "official_listing",
+    "referenceId": "20221992",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "crowdstrike-engineer-ii-virtualization-r30168",
+    "title": "Engineer II – Virtualization",
+    "company": {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "website": "https://www.crowdstrike.com/",
+      "industry": "Cloud and endpoint cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote)",
+    "experienceMin": 5,
+    "experienceMax": null,
+    "category": "IT Infrastructure",
+    "skills": [
+      "OpenStack",
+      "Linux",
+      "VMware",
+      "Kubernetes",
+      "Ansible",
+      "Python",
+      "Networking"
+    ],
+    "summary": "Maintain production virtualization environments and internal datacentres. The role specifies an 8 AM to 5 PM IST shift and at least five years administering large-scale OpenStack environments.",
+    "responsibilities": [
+      "Maintain internal server and virtual infrastructure",
+      "Troubleshoot Linux, networking and hypervisors",
+      "Automate system operations",
+      "Participate in incident response"
+    ],
+    "applicationUrl": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/India---Remote/Engineer-II---Virtualization_R30168",
+    "applicationKind": "official_detail",
+    "referenceId": "R30168",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-engineering-manager-authorization",
+    "title": "Engineering Manager, Authorization",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 12,
+    "experienceMax": null,
+    "category": "Engineering Management",
+    "skills": [
+      "Identity and Access Management",
+      "Authentication",
+      "Platform Architecture",
+      "Engineering Leadership",
+      "SaaS"
+    ],
+    "summary": "Lead authorization platform engineering. The employer requires 12+ years in software engineering, including at least four in direct engineering management.",
+    "responsibilities": [
+      "Lead product engineering and architecture decisions",
+      "Improve security and reliability of authorization services",
+      "Manage and mentor engineering teams",
+      "Align delivery with product goals"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/5e232fd2-36cf-4826-9a8f-73203e7554dd",
+    "applicationKind": "official_detail",
+    "referenceId": "5e232fd2-36cf-4826-9a8f-73203e7554dd",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-engineering-manager-devices",
+    "title": "Engineering Manager, Devices",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 4,
+    "experienceMax": null,
+    "category": "Engineering Management",
+    "skills": [
+      "Engineering Leadership",
+      "SaaS",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Agile",
+      "Product Engineering"
+    ],
+    "summary": "Lead device-management engineering teams. The stated four-year minimum refers to experience leading cloud software engineering teams, not total professional experience.",
+    "responsibilities": [
+      "Guide device-management feature delivery and architecture",
+      "Mentor and develop software and quality engineers",
+      "Coordinate technical and product stakeholders",
+      "Improve software quality and operational reliability"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/135899b9-8cd1-4803-b3d8-919673540640",
+    "applicationKind": "official_detail",
+    "referenceId": "135899b9-8cd1-4803-b3d8-919673540640",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "cyient-full-stack-20260812",
+    "title": "Full Stack Developer",
+    "company": {
+      "id": "cyient",
+      "name": "Cyient",
+      "website": "https://www.cyient.com/",
+      "industry": "Digital and engineering services",
+      "logo": ""
+    },
+    "location": "Hyderabad",
+    "experienceMin": 5,
+    "experienceMax": 8,
+    "category": "Full Stack Development",
+    "skills": [
+      "React",
+      "TypeScript",
+      "C#",
+      "ASP.NET Core",
+      "Node.js",
+      "SQL"
+    ],
+    "summary": "Build and maintain full-stack web applications.",
+    "responsibilities": [
+      "Develop web interfaces and APIs",
+      "Integrate databases and authentication",
+      "Test and maintain production applications"
+    ],
+    "applicationUrl": "https://careers.cyient.com/cyient/jobview/senior-software-engineer-hyderabad-india-2026081215314111",
+    "applicationKind": "official_detail",
+    "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221748",
+    "title": "Java Developer – Software Test & Release",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Backend Development",
+    "skills": [
+      "Java",
+      "Spring",
+      "Microservices",
+      "Docker",
+      "JUnit"
+    ],
+    "summary": "Develop and test cloud-ready Java microservices. The listing headline indicates 3–6 years; its detailed description mentions 2–5 years. Confirm the experience requirement with the employer.",
+    "responsibilities": [
+      "Build scalable Java services",
+      "Support automated tests and release workflows",
+      "Collaborate in Agile delivery"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20221748&job=senior-engineer-software-test-and-release",
+    "applicationKind": "official_detail",
+    "referenceId": "20221748",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "zimperium-junior-qa-automation-api",
+    "title": "Jr. QA Automation (API)",
+    "company": {
+      "id": "zimperium",
+      "name": "Zimperium",
+      "website": "https://zimperium.com/",
+      "industry": "Mobile and application cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote; Bengaluru preferred)",
+    "experienceMin": 1,
+    "experienceMax": 3,
+    "category": "QA & Testing",
+    "skills": [
+      "Java",
+      "Selenium",
+      "API Testing",
+      "Postman",
+      "SQL",
+      "Git",
+      "JUnit"
+    ],
+    "summary": "Test mobile threat defence applications, SDKs and APIs using automated frameworks. Bengaluru is preferred; job posting specifies remote work.",
+    "responsibilities": [
+      "Develop and maintain test automation",
+      "Perform API and mobile application security testing",
+      "Identify defects and verify fixes",
+      "Support reliable product releases"
+    ],
+    "applicationUrl": "https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82",
+    "applicationKind": "official_detail",
+    "referenceId": "aa5febcf-51f0-40c2-81e3-a86ab39fef82",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "zimperium-lead-devops-engineer-ai-gpu",
+    "title": "Lead DevOps Engineer (AI & GPU)",
+    "company": {
+      "id": "zimperium",
+      "name": "Zimperium",
+      "website": "https://zimperium.com/",
+      "industry": "Mobile and application cybersecurity",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "DevOps",
+      "MLOps",
+      "Kubernetes",
+      "Helm",
+      "Argo CD",
+      "GPU",
+      "Prometheus",
+      "OpenTelemetry"
+    ],
+    "summary": "Operate infrastructure for AI-powered mobile cybersecurity products, including model serving, deployment, monitoring and observability.",
+    "responsibilities": [
+      "Automate build and deployment pipelines",
+      "Manage model-serving infrastructure",
+      "Develop observability and traffic routing",
+      "Optimise compute resources and platform stability"
+    ],
+    "applicationUrl": "https://jobs.lever.co/zimperium/f77ac05f-b87a-43ab-93d3-c2293b5400ef",
+    "applicationKind": "official_detail",
+    "referenceId": "f77ac05f-b87a-43ab-93d3-c2293b5400ef",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221933",
+    "title": "Lead Linux Kernel Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 7,
+    "experienceMax": 10,
+    "category": "Embedded Systems",
+    "skills": [
+      "Embedded Linux",
+      "Android BSP",
+      "Device Drivers",
+      "Qualcomm"
+    ],
+    "summary": "Develop Linux and Android board support software.",
+    "responsibilities": [
+      "Support kernel driver bring-up",
+      "Develop boot architecture and device trees",
+      "Improve platform stability"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20221933&job=lead-engineer-kernel-and-driver-linux",
+    "applicationKind": "official_detail",
+    "referenceId": "20221933",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "kpit-linux-system-administrator",
+    "title": "Linux System Administrator L2/L3",
+    "company": {
+      "id": "kpit",
+      "name": "KPIT Technologies",
+      "website": "https://www.kpit.com/",
+      "industry": "Automotive software and mobility engineering",
+      "logo": ""
+    },
+    "location": "Pune",
+    "experienceMin": 5,
+    "experienceMax": 8,
+    "category": "IT Infrastructure",
+    "skills": [
+      "Linux",
+      "Red Hat",
+      "Ubuntu",
+      "VMware",
+      "Proxmox",
+      "Python"
+    ],
+    "summary": "Maintain Linux environments and virtualised infrastructure.",
+    "responsibilities": [
+      "Manage and troubleshoot Linux systems",
+      "Support virtualisation environments",
+      "Maintain automation scripts"
+    ],
+    "applicationUrl": "https://www.kpit.com/job-listing/?country=India&exp=&location=&show_all=1",
+    "applicationKind": "official_listing",
+    "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-principal-cloud-platform-engineer",
+    "title": "Principal Cloud Platform Engineer",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 12,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "Go",
+      "Python",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Terraform",
+      "Argo CD",
+      "Observability"
+    ],
+    "summary": "Lead the architecture of the shared cloud platform and developer tooling. Requires 12+ years in software engineering, including at least five in platform engineering, SRE, infrastructure or DevOps.",
+    "responsibilities": [
+      "Design resilient multi-region infrastructure",
+      "Build internal platform services and deployment tools",
+      "Improve reliability, security and resource efficiency",
+      "Lead incident response and mentor engineers"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/2eeaedae-6d0b-49d1-874d-1651e735e6e7",
+    "applicationKind": "official_detail",
+    "referenceId": "2eeaedae-6d0b-49d1-874d-1651e735e6e7",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222795",
+    "title": "Principal Linux Application Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Pune",
+    "experienceMin": 11,
+    "experienceMax": 15,
+    "category": "Automotive Technology",
+    "skills": [
+      "C++",
+      "Linux",
+      "Telematics",
+      "eSIM"
+    ],
+    "summary": "Develop vehicle telematics software and diagnostics.",
+    "responsibilities": [
+      "Support telematics diagnostics",
+      "Develop Linux-based components",
+      "Support system security and integration"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222795&job=principal-engineer-app-f-w-and-mw-linux",
+    "applicationKind": "official_detail",
+    "referenceId": "20222795",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222801",
+    "title": "Principal Linux Kernel Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 11,
+    "experienceMax": 15,
+    "category": "Embedded Systems",
+    "skills": [
+      "C",
+      "Linux Kernel",
+      "Device Drivers",
+      "BSP"
+    ],
+    "summary": "Develop low-level software for embedded Linux systems.",
+    "responsibilities": [
+      "Develop kernel modules and drivers",
+      "Support board bring-up and debugging",
+      "Integrate hardware interfaces"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222801&job=principal-engineer-kernel-and-driver-linux",
+    "applicationKind": "official_detail",
+    "referenceId": "20222801",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222472",
+    "title": "Project Manager",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 11,
+    "experienceMax": 15,
+    "category": "Technology Management",
+    "skills": [
+      "Project Management",
+      "Risk Management",
+      "Quality Assurance"
+    ],
+    "summary": "Manage technology project delivery and stakeholder communication.",
+    "responsibilities": [
+      "Coordinate project delivery and milestones",
+      "Manage risks, staffing and escalation",
+      "Support quality and customer engagement"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222472&job=project-manager",
+    "applicationKind": "official_detail",
+    "referenceId": "20222472",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "cyient-qgis-python-20260813",
+    "title": "QGIS Python Developer",
+    "company": {
+      "id": "cyient",
+      "name": "Cyient",
+      "website": "https://www.cyient.com/",
+      "industry": "Digital and engineering services",
+      "logo": ""
+    },
+    "location": "Hyderabad",
+    "experienceMin": 2,
+    "experienceMax": 4,
+    "category": "Geospatial Technology",
+    "skills": [
+      "QGIS",
+      "Python",
+      "GIS",
+      "Spatial Analysis"
+    ],
+    "summary": "Develop GIS applications and geospatial processing tools.",
+    "responsibilities": [
+      "Create QGIS applications and automation",
+      "Process spatial data",
+      "Support geospatial analysis"
+    ],
+    "applicationUrl": "https://careers.cyient.com/cyient/jobview/qgis-python-developer-hyderabad-india-2026081312013549?source=linkedin",
+    "applicationKind": "official_detail",
+    "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "cyient-ai-ml-20261005",
+    "title": "Senior AI/ML Engineer",
+    "company": {
+      "id": "cyient",
+      "name": "Cyient",
+      "website": "https://www.cyient.com/",
+      "industry": "Digital and engineering services",
+      "logo": ""
+    },
+    "location": "Hyderabad",
+    "experienceMin": 4,
+    "experienceMax": null,
+    "category": "AI & Machine Learning",
+    "skills": [
+      "Python",
+      "Azure",
+      "Computer Vision",
+      "NLP",
+      "MLOps"
+    ],
+    "summary": "Develop and deploy AI and machine learning solutions.",
+    "responsibilities": [
+      "Build AI pipelines and computer vision models",
+      "Support document analysis and information extraction",
+      "Deploy and maintain production models"
+    ],
+    "applicationUrl": "https://careers.cyient.com/cyient/jobview/senior-ai-ml-engineer-hyderabad-india-2026100513162643?id=1190781",
+    "applicationKind": "official_detail",
+    "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221753",
+    "title": "Senior Android Framework Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Mobile Development",
+    "skills": [
+      "Android Framework",
+      "AOSP"
+    ],
+    "summary": "Support Android core framework development.",
+    "responsibilities": [
+      "Contribute to Android framework engineering",
+      "Support platform integration and testing"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20221753&job=senior-engineer-app-f-w-and-mw-android",
+    "applicationKind": "official_detail",
+    "referenceId": "20221753",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221751",
+    "title": "Senior Android Multimedia Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "C",
+      "C++",
+      "Java",
+      "Camera HAL"
+    ],
+    "summary": "Support camera and audio bringing-up on Android.",
+    "responsibilities": [
+      "Develop camera and multimedia framework components",
+      "Support Android OS integration",
+      "Troubleshoot streaming workflows"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20221751&job=senior-engineer-app-f-w-and-mw-android",
+    "applicationKind": "official_detail",
+    "referenceId": "20221751",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20221762",
+    "title": "Senior Android Telephony Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "RIL",
+      "Java",
+      "C",
+      "eSIM"
+    ],
+    "summary": "Develop and optimise mobile telephony software.",
+    "responsibilities": [
+      "Support modem integration and RIL customisation",
+      "Contribute to IMS and 4G/5G support",
+      "Support certification testing"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20221762&job=senior-engineer-app-f-w-and-mw-android",
+    "applicationKind": "official_detail",
+    "referenceId": "20221762",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222050",
+    "title": "Senior Data Analytics Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Data Engineering",
+    "skills": [
+      "Python",
+      "SQL",
+      "Azure",
+      "Databricks",
+      "Snowflake"
+    ],
+    "summary": "Develop scalable data pipelines and analytics platforms.",
+    "responsibilities": [
+      "Build ETL and ELT workflows",
+      "Ingest and transform data",
+      "Support cloud data platforms"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222050&job=senior-engineer-data-analytics",
+    "applicationKind": "official_detail",
+    "referenceId": "20222050",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222248",
+    "title": "Senior Firmware Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Chennai",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Automotive Technology",
+    "skills": [
+      "Embedded C",
+      "C++",
+      "AUTOSAR",
+      "CAN",
+      "Linux"
+    ],
+    "summary": "Develop firmware for automotive electronic control units.",
+    "responsibilities": [
+      "Implement diagnostics and communication components",
+      "Contribute to AUTOSAR and Linux driver work",
+      "Validate embedded software"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222248&job=senior-engineer-firmware",
+    "applicationKind": "official_detail",
+    "referenceId": "20222248",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222663",
+    "title": "Senior Frontend Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Pune",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Automotive Technology",
+    "skills": [
+      "Qt",
+      "QML",
+      "C++",
+      "Automotive HMI"
+    ],
+    "summary": "Build interfaces for automotive HMI applications.",
+    "responsibilities": [
+      "Develop Qt Quick/QML interfaces",
+      "Optimise responsiveness and performance",
+      "Maintain application components"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers?country=ind",
+    "applicationKind": "official_listing",
+    "referenceId": "20222663",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222790",
+    "title": "Senior Linux Application Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Automotive Technology",
+    "skills": [
+      "C++",
+      "Linux",
+      "Telematics"
+    ],
+    "summary": "Develop communication software for vehicle telematics.",
+    "responsibilities": [
+      "Design and code telematics components",
+      "Perform unit and integration testing",
+      "Support code reviews"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222790&job=senior-engineer-app-f-w-and-mw-linux",
+    "applicationKind": "official_detail",
+    "referenceId": "20222790",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222913",
+    "title": "Senior Mobile App Developer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "iOS",
+      "Kotlin",
+      "Swift",
+      "React Native"
+    ],
+    "summary": "Develop, test and maintain mobile applications. The listing headline indicates 3–6 years; its detailed description mentions 2–5 years. Confirm the experience requirement with the employer.",
+    "responsibilities": [
+      "Design and implement mobile application features",
+      "Troubleshoot defects and support releases",
+      "Collaborate on technical delivery"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers/job?id=20222913&job=senior-engineer-mobile-app-dev",
+    "applicationKind": "official_detail",
+    "referenceId": "20222913",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-senior-mobile-software-engineer-android",
+    "title": "Senior Mobile Software Engineer (Android), Identity & Security",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": 12,
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "Kotlin",
+      "Mobile Security",
+      "Authentication",
+      "OAuth",
+      "OIDC",
+      "CI/CD"
+    ],
+    "summary": "Develop native Android features for JumpCloud's mobile authentication and password management products.",
+    "responsibilities": [
+      "Implement secure authentication and credential storage",
+      "Build and maintain Android application features",
+      "Test, release and monitor mobile software",
+      "Collaborate with platform engineers"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/f6cf0d3c-f5f0-4140-9b47-36849bba00eb",
+    "applicationKind": "official_detail",
+    "referenceId": "f6cf0d3c-f5f0-4140-9b47-36849bba00eb",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "sasken-20222492",
+    "title": "Senior RTOS Engineer",
+    "company": {
+      "id": "sasken",
+      "name": "Sasken Technologies",
+      "website": "https://www.sasken.com/",
+      "industry": "Product engineering and embedded software",
+      "logo": ""
+    },
+    "location": "Pune",
+    "experienceMin": 3,
+    "experienceMax": 6,
+    "category": "Embedded Systems",
+    "skills": [
+      "Embedded C",
+      "C++",
+      "RTOS"
+    ],
+    "summary": "Design and validate embedded firmware.",
+    "responsibilities": [
+      "Develop real-time software",
+      "Validate device behaviour",
+      "Support embedded systems integration"
+    ],
+    "applicationUrl": "https://www.sasken.com/careers?country=ind",
+    "applicationKind": "official_listing",
+    "referenceId": "20222492",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "proofpoint-senior-software-engineer-r13403",
+    "title": "Senior Software Engineer",
+    "company": {
+      "id": "proofpoint",
+      "name": "Proofpoint",
+      "website": "https://www.proofpoint.com/",
+      "industry": "Cloud, email and data security",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 6,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Python",
+      "Node.js",
+      "Microservices",
+      "Cloud Security"
+    ],
+    "summary": "Develop cloud and data security product features for large-scale SaaS environments. The listing requires at least six years developing software and three years working with public clouds.",
+    "responsibilities": [
+      "Develop software to model cloud infrastructure",
+      "Analyse security risks and vulnerabilities",
+      "Design scalable product services",
+      "Test and debug software components"
+    ],
+    "applicationUrl": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Bengaluru-India---Remote/Senior-Software-Engineer_R13403",
+    "applicationKind": "official_detail",
+    "referenceId": "R13403",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-senior-software-engineer-pam-iam",
+    "title": "Senior Software Engineer – Privileged Access Management (PAM/IAM)",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "C#",
+      ".NET",
+      "Go",
+      "REST APIs",
+      "AWS",
+      "Kubernetes",
+      "PostgreSQL"
+    ],
+    "summary": "Build scalable services and enterprise access-management features for the general-purpose security platform.",
+    "responsibilities": [
+      "Design secure backend and cross-platform components",
+      "Integrate privileged access controls",
+      "Improve testing and delivery automation",
+      "Troubleshoot production incidents"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
+    "applicationKind": "official_detail",
+    "referenceId": "0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "tanla-soc-manager",
+    "title": "SOC Manager",
+    "company": {
+      "id": "tanla",
+      "name": "Tanla Platforms",
+      "website": "https://www.tanla.com/",
+      "industry": "Cloud communications and software",
+      "logo": ""
+    },
+    "location": "Hyderabad",
+    "experienceMin": 10,
+    "experienceMax": 11,
+    "category": "Cybersecurity",
+    "skills": [
+      "SOC",
+      "SIEM",
+      "EDR",
+      "Incident Response",
+      "Threat Hunting"
+    ],
+    "summary": "Lead defensive security operations across Tanla Group companies.",
+    "responsibilities": [
+      "Coordinate incident response and detection",
+      "Monitor security coverage and threat hunting",
+      "Support audits, remediation and reporting"
+    ],
+    "applicationUrl": "https://www.tanla.com/job-info/soc-manager-tanla-group",
+    "applicationKind": "official_detail",
+    "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-staff-engineer-cloud-platform",
+    "title": "Staff Engineer, Cloud Platform",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 10,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "Go",
+      "Python",
+      "AWS",
+      "GCP",
+      "Terraform",
+      "Kubernetes",
+      "Datadog",
+      "Prometheus"
+    ],
+    "summary": "Develop platform observability, reliability and cloud resource cost optimisation. Requires 10+ years in software engineering, at least four in relevant infrastructure roles.",
+    "responsibilities": [
+      "Build and maintain observability tooling",
+      "Improve cloud resilience and incident response",
+      "Automate infrastructure provisioning with Terraform",
+      "Optimise cloud resource consumption"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/70b35b11-8ce1-4eea-a9fd-44f30fe617f5",
+    "applicationKind": "official_detail",
+    "referenceId": "70b35b11-8ce1-4eea-a9fd-44f30fe617f5",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-staff-software-engineer-identity-ai",
+    "title": "Staff Software Engineer, Identity & AI Platform",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 10,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "Go",
+      "Kafka",
+      "Kubernetes",
+      "PostgreSQL",
+      "Redis",
+      "OAuth",
+      "OIDC"
+    ],
+    "summary": "Shape the distributed backend of the identity platform for users and AI agents. Requires experience leading multi-team architecture.",
+    "responsibilities": [
+      "Design event-driven and scalable backend services",
+      "Define data models for distributed workloads",
+      "Improve authentication and authorization infrastructure",
+      "Guide engineering teams on technical decisions"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+    "applicationKind": "official_detail",
+    "referenceId": "b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "ltts-4495088277",
+    "title": "System Test Execution Engineer",
+    "company": {
+      "id": "ltts",
+      "name": "L&T Technology Services",
+      "website": "https://www.ltts.com/",
+      "industry": "Engineering and technology services",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Automotive Technology",
+    "skills": [
+      "BSW",
+      "HIL",
+      "CANoe",
+      "Python",
+      "CAPL"
+    ],
+    "summary": "Test embedded automotive software and basic software modules. The listing says 2–5 years; required skills specify 3–5 years in automotive embedded testing. Confirm eligibility with the employer.",
+    "responsibilities": [
+      "Execute manual and automated validation",
+      "Maintain HIL test cases",
+      "Analyse defects and test results"
+    ],
+    "applicationUrl": "https://in.linkedin.com/jobs/view/system-test-execution-engineer-at-l-t-technology-services-4495088277",
+    "applicationKind": "company_linkedin",
+    "referenceId": "4495088277",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "cyient-teamcenter-4502821792",
+    "title": "Teamcenter Developer",
+    "company": {
+      "id": "cyient",
+      "name": "Cyient",
+      "website": "https://www.cyient.com/",
+      "industry": "Digital and engineering services",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Enterprise Software",
+    "skills": [
+      "Teamcenter",
+      "PLM"
+    ],
+    "summary": "Develop and maintain Teamcenter product lifecycle management solutions.",
+    "responsibilities": [
+      "Support PLM development",
+      "Configure and integrate Teamcenter components"
+    ],
+    "applicationUrl": "https://in.linkedin.com/jobs/view/teamcenter-developer-at-cyient-4502821792",
+    "applicationKind": "company_linkedin",
+    "referenceId": "4502821792",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "cyient-teamcenter-migration-4502820855",
+    "title": "Teamcenter Migration Developer",
+    "company": {
+      "id": "cyient",
+      "name": "Cyient",
+      "website": "https://www.cyient.com/",
+      "industry": "Digital and engineering services",
+      "logo": ""
+    },
+    "location": "Hyderabad",
+    "experienceMin": 2,
+    "experienceMax": 5,
+    "category": "Enterprise Software",
+    "skills": [
+      "Teamcenter",
+      "Java",
+      "Data Migration",
+      "PLM"
+    ],
+    "summary": "Support migration of product lifecycle management data.",
+    "responsibilities": [
+      "Develop migration scripts",
+      "Support data migration and validation",
+      "Maintain Teamcenter integrations"
+    ],
+    "applicationUrl": "https://in.linkedin.com/jobs/view/teamcenter-migration-developer-at-cyient-4502820855",
+    "applicationKind": "company_linkedin",
+    "referenceId": "4502820855",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "ltts-1371802766",
+    "title": "Validation Engineer",
+    "company": {
+      "id": "ltts",
+      "name": "L&T Technology Services",
+      "website": "https://www.ltts.com/",
+      "industry": "Engineering and technology services",
+      "logo": ""
+    },
+    "location": "Bengaluru",
+    "experienceMin": 7,
+    "experienceMax": null,
+    "category": "Automotive Technology",
+    "skills": [
+      "C",
+      "C++",
+      "Python",
+      "Linux",
+      "Xen",
+      "PyTest"
+    ],
+    "summary": "Validate software on automotive compute platforms.",
+    "responsibilities": [
+      "Develop test automation for virtualisation and OS components",
+      "Validate boot flows and IVI features",
+      "Maintain test suites"
+    ],
+    "applicationUrl": "https://jobs.ltts.com/job/Bangalore-Validation-Engineer/1371802766/",
+    "applicationKind": "official_detail",
+    "referenceId": "1371802766",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "trellix-vulnerability-management-engineer-jr0038063",
+    "title": "Vulnerability Management Engineer (AI Automation)",
+    "company": {
+      "id": "trellix",
+      "name": "Trellix",
+      "website": "https://www.trellix.com/",
+      "industry": "Enterprise cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote)",
+    "experienceMin": 5,
+    "experienceMax": null,
+    "category": "Cybersecurity",
+    "skills": [
+      "Python",
+      "Vulnerability Management",
+      "Cloud Security",
+      "AI Automation",
+      "Docker",
+      "Kubernetes",
+      "CVSS",
+      "LangChain"
+    ],
+    "summary": "Improve security vulnerability management and automate detection, validation and remediation workflows across cloud and application environments.",
+    "responsibilities": [
+      "Assess vulnerabilities and prioritise technical remediation",
+      "Automate security analysis and ticket workflows",
+      "Build reporting and governance tools",
+      "Work with IT, DevOps and engineering teams"
+    ],
+    "applicationUrl": "https://trellix.wd1.myworkdayjobs.com/enterprisecareers/job/Remote-India/Vulnerability-Management-Engineer--AI-Automation-_JR0038063",
+    "applicationKind": "official_detail",
+    "referenceId": "JR0038063",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  }
+]
