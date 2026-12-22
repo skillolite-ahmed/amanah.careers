@@ -1,6 +1,4 @@
-import { ArrowDown, MessageCircle, ShieldCheck, Users, Search, Compass, Network, FileText } from 'lucide-react';
-import { siteConfig } from '../config/site';
-import { ApplyLink } from './Shared';
+import { ArrowDown, ShieldCheck, Users, Search, Compass, Network, FileText } from 'lucide-react';
 
 export function Hero() {
   return <section id="home" className="hero-section">
@@ -10,8 +8,7 @@ export function Hero() {
         <h1>Advance Your Career.<br/><span>Stay True to Your Values.</span></h1>
         <p className="hero-lead">Personalised halal-focused career support for IT professionals with <strong className="experience-highlight">3+ years of total professional work experience.</strong></p>
         <div className="hero-trust"><span><ShieldCheck size={18} aria-hidden="true"/> No upfront payment to begin</span><span><Users size={18} aria-hidden="true"/> Personalised human support</span></div>
-        <div className="hero-actions"><ApplyLink/><a className="button button-secondary" href={siteConfig.contact.whatsapp} target="_blank" rel="noopener noreferrer"><MessageCircle size={19} aria-hidden="true"/> Connect on WhatsApp</a></div>
-        <div className="hero-job-links"><a className="hero-process-link" href="#approach">Explore Our Services <ArrowDown size={16} aria-hidden="true"/></a><a className="hero-process-link" href="/jobs">Explore Jobs <Search size={16} aria-hidden="true"/></a></div>
+        <div className="hero-actions"><a className="button button-primary" href="#values">How Our Personalised Service Works <ArrowDown size={18} aria-hidden="true"/></a></div>
       </div>
       <div className="hero-visual" aria-hidden="true">
         <div className="ecosystem">

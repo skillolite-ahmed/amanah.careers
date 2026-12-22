@@ -62,12 +62,27 @@ export function buildPublishedJobs(companies, vacancies, today=indiaToday()) {
       require(!v.closing_date||dateOK(v.closing_date),'invalid closing date');
       require(webURL(v.source_url),'source URL missing');
       const app=webURL(v.application_url);
-      require(app&&split(c.application_hosts).some(h=>app.hostname===h||app.hostname.endsWith('.'+h)),'application URL is not on an allowed official career host');
-      require(app.pathname!=='/'||app.search.length>0,'application URL must be role-specific, not an employer homepage');
-      require(v.direct_application_confirmed==='yes','a human must confirm the direct vacancy/application link');
+      require(app,'application URL is missing or invalid');
+      const officialHost=split(c.application_hosts).some(h=>app.hostname===h||app.hostname.endsWith('.'+h));
+      let applicationKind;
+      if(v.source_kind==='company_linkedin'){
+        require((app.hostname==='linkedin.com'||app.hostname.endsWith('.linkedin.com'))&&app.pathname.includes('/jobs/view/')&&v.application_url===v.source_url,'original company LinkedIn vacancy link required');
+        require(v.direct_application_confirmed==='yes','a human must confirm the company-posted vacancy link');
+        applicationKind='company_linkedin';
+      } else if(v.source_kind==='official_listing'){
+        require(officialHost&&v.application_url===v.source_url,'official employer listing URL required');
+        require(v.direct_application_confirmed==='no','listing fallback must not be described as a direct vacancy link');
+        applicationKind='official_listing';
+      } else {
+        require(v.source_kind==='official_detail','unknown application source type');
+        require(officialHost,'application URL is not on an allowed official career host');
+        require(app.pathname!=='/'||app.search.length>0,'application URL must be role-specific, not an employer homepage');
+        require(v.direct_application_confirmed==='yes','a human must confirm the direct vacancy/application link');
+        applicationKind='official_detail';
+      }
       const expiresOn=[addDays(v.application_checked_on,14),v.closing_date||'9999-12-31'].sort()[0];
       if(expiresOn<today)continue;
-      published.push({id:v.id,title:v.title,company:{id:c.id,name:c.name,website:c.website,industry:c.industry,logo:c.logo_path},location:v.location,experienceMin:Number(v.experience_min),experienceMax:v.experience_max===''?null:Number(v.experience_max),category:v.category,skills:split(v.skills),summary:v.summary,responsibilities:split(v.responsibilities),applicationUrl:v.application_url,referenceId:v.reference_id,verifiedOn:v.verified_on,applicationCheckedOn:v.application_checked_on,expiresOn});
+      published.push({id:v.id,title:v.title,company:{id:c.id,name:c.name,website:c.website,industry:c.industry,logo:c.logo_path},location:v.location,experienceMin:Number(v.experience_min),experienceMax:v.experience_max===''?null:Number(v.experience_max),category:v.category,skills:split(v.skills),summary:v.summary,responsibilities:split(v.responsibilities),applicationUrl:v.application_url,applicationKind,referenceId:v.reference_id,verifiedOn:v.verified_on,applicationCheckedOn:v.application_checked_on,expiresOn});
     } catch(e){errors.push(v.id+': '+e.message);}
   }
   if(errors.length)throw Error('Publication blocked; fix these verified rows:\n'+errors.join('\n'));
