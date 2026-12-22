@@ -97,6 +97,14 @@ function ApplicationGuide({job}:{job:Job}) {
   const isLinkedIn=job.applicationKind==='company_linkedin';
   const applyLabel=isListing?'Find This Vacancy on Employer Site':isLinkedIn?'Apply on LinkedIn':'Apply for This Vacancy';
   const applyNote=isListing?'This opens the employer’s official vacancy list. Search for '+(job.referenceId?'job ID '+job.referenceId:'“'+job.title+'”')+' to find the opportunity.':isLinkedIn?'Opens the original company-posted LinkedIn vacancy.':'Apply directly on the employer’s official application platform.';
+  const resumeMessage = [
+    'Hi Amanah Careers! I came across your website and would like to get free personalised resume assistance for a job opportunity. Could you please guide me on how to get started?',
+    '',
+    'Job: '+job.title,
+    'Company: '+job.company.name,
+    'Vacancy link: '+siteConfig.website+'/jobs/'+job.id,
+  ].join('\n');
+  const resumeSupportUrl = 'https://wa.me/'+siteConfig.contact.phone.replace(/\D/g,'')+'?text='+encodeURIComponent(resumeMessage);
   const subject=encodeURIComponent('Job feedback — '+job.title+' — '+job.company.name);
   const feedback=(answer:string)=>'mailto:'+siteConfig.contact.email+'?subject='+subject+'&body='+encodeURIComponent('Was this opportunity helpful? '+answer+'\nVacancy: '+job.title+'\nCompany: '+job.company.name+'\nApplication link: '+job.applicationUrl+'\n\nAdditional feedback: ');
   return <section className="jobs-guide" aria-labelledby="before-apply">
@@ -105,7 +113,7 @@ function ApplicationGuide({job}:{job:Job}) {
       {['Read the job requirements carefully and highlight relevant skills you actually have.','Use a clean, single-column layout with standard section headings and simple formatting.','Include relevant keywords naturally and strengthen experience with measurable achievements.','Proofread your contact details, employment dates and content. Never invent skills or experience.'].map(t=><li key={t}><CheckCircle size={18} aria-hidden="true"/><span>{t}</span></li>)}
     </ul>
     <div className="jobs-help-grid">
-      <div className="jobs-help"><div className="jobs-help-top"><h3>Personalised resume assistance</h3><span className="jobs-free">100% free</span></div><p>Need help tailoring your resume for this role? Contact us for free personalised resume-building support.</p><a className="button button-secondary" href={siteConfig.contact.whatsapp} target="_blank" rel="noopener noreferrer"><MessageCircle size={17}/> Contact Us <ArrowUpRight size={16}/></a></div>
+      <div className="jobs-help"><div className="jobs-help-top"><h3>Personalised resume assistance</h3><span className="jobs-free">100% free</span></div><p>Need help tailoring your resume for this role? Contact us for free personalised resume-building support.</p><a className="button button-secondary" href={resumeSupportUrl} target="_blank" rel="noopener noreferrer"><MessageCircle size={17}/> Get Free Resume Support <ArrowUpRight size={16}/></a></div>
       <div className="jobs-help"><h3>Personalised job search support</h3><p>Find opportunities that match your skills, experience and career goals with our personalised career service.</p><a className="button button-secondary" href={siteConfig.forms.client} target="_blank" rel="noopener noreferrer">Explore Personalised Support <ArrowUpRight size={16}/></a></div>
     </div>
     <div className="jobs-apply"><a className="button button-primary" href={job.applicationUrl} target="_blank" rel="noopener noreferrer">{applyLabel} <ArrowUpRight size={19}/></a><p>{applyNote}</p></div>
