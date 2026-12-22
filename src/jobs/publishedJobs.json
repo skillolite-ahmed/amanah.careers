@@ -133,6 +133,115 @@
     "expiresOn": "2027-01-05"
   },
   {
+    "id": "crowdstrike-engineer-ii-virtualization-r30168",
+    "title": "Engineer II – Virtualization",
+    "company": {
+      "id": "crowdstrike",
+      "name": "CrowdStrike",
+      "website": "https://www.crowdstrike.com/",
+      "industry": "Cloud and endpoint cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote)",
+    "experienceMin": 5,
+    "experienceMax": null,
+    "category": "IT Infrastructure",
+    "skills": [
+      "OpenStack",
+      "Linux",
+      "VMware",
+      "Kubernetes",
+      "Ansible",
+      "Python",
+      "Networking"
+    ],
+    "summary": "Maintain production virtualization environments and internal datacentres. The role specifies an 8 AM to 5 PM IST shift and at least five years administering large-scale OpenStack environments.",
+    "responsibilities": [
+      "Maintain internal server and virtual infrastructure",
+      "Troubleshoot Linux, networking and hypervisors",
+      "Automate system operations",
+      "Participate in incident response"
+    ],
+    "applicationUrl": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/India---Remote/Engineer-II---Virtualization_R30168",
+    "applicationKind": "official_detail",
+    "referenceId": "R30168",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-engineering-manager-authorization",
+    "title": "Engineering Manager, Authorization",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 12,
+    "experienceMax": null,
+    "category": "Engineering Management",
+    "skills": [
+      "Identity and Access Management",
+      "Authentication",
+      "Platform Architecture",
+      "Engineering Leadership",
+      "SaaS"
+    ],
+    "summary": "Lead authorization platform engineering. The employer requires 12+ years in software engineering, including at least four in direct engineering management.",
+    "responsibilities": [
+      "Lead product engineering and architecture decisions",
+      "Improve security and reliability of authorization services",
+      "Manage and mentor engineering teams",
+      "Align delivery with product goals"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/5e232fd2-36cf-4826-9a8f-73203e7554dd",
+    "applicationKind": "official_detail",
+    "referenceId": "5e232fd2-36cf-4826-9a8f-73203e7554dd",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-engineering-manager-devices",
+    "title": "Engineering Manager, Devices",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 4,
+    "experienceMax": null,
+    "category": "Engineering Management",
+    "skills": [
+      "Engineering Leadership",
+      "SaaS",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Agile",
+      "Product Engineering"
+    ],
+    "summary": "Lead device-management engineering teams. The stated four-year minimum refers to experience leading cloud software engineering teams, not total professional experience.",
+    "responsibilities": [
+      "Guide device-management feature delivery and architecture",
+      "Mentor and develop software and quality engineers",
+      "Coordinate technical and product stakeholders",
+      "Improve software quality and operational reliability"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/135899b9-8cd1-4803-b3d8-919673540640",
+    "applicationKind": "official_detail",
+    "referenceId": "135899b9-8cd1-4803-b3d8-919673540640",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
     "id": "cyient-full-stack-20260812",
     "title": "Full Stack Developer",
     "company": {
@@ -202,6 +311,81 @@
     "expiresOn": "2027-01-05"
   },
   {
+    "id": "zimperium-junior-qa-automation-api",
+    "title": "Jr. QA Automation (API)",
+    "company": {
+      "id": "zimperium",
+      "name": "Zimperium",
+      "website": "https://zimperium.com/",
+      "industry": "Mobile and application cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote; Bengaluru preferred)",
+    "experienceMin": 1,
+    "experienceMax": 3,
+    "category": "QA & Testing",
+    "skills": [
+      "Java",
+      "Selenium",
+      "API Testing",
+      "Postman",
+      "SQL",
+      "Git",
+      "JUnit"
+    ],
+    "summary": "Test mobile threat defence applications, SDKs and APIs using automated frameworks. Bengaluru is preferred; job posting specifies remote work.",
+    "responsibilities": [
+      "Develop and maintain test automation",
+      "Perform API and mobile application security testing",
+      "Identify defects and verify fixes",
+      "Support reliable product releases"
+    ],
+    "applicationUrl": "https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82",
+    "applicationKind": "official_detail",
+    "referenceId": "aa5febcf-51f0-40c2-81e3-a86ab39fef82",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "zimperium-lead-devops-engineer-ai-gpu",
+    "title": "Lead DevOps Engineer (AI & GPU)",
+    "company": {
+      "id": "zimperium",
+      "name": "Zimperium",
+      "website": "https://zimperium.com/",
+      "industry": "Mobile and application cybersecurity",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "DevOps",
+      "MLOps",
+      "Kubernetes",
+      "Helm",
+      "Argo CD",
+      "GPU",
+      "Prometheus",
+      "OpenTelemetry"
+    ],
+    "summary": "Operate infrastructure for AI-powered mobile cybersecurity products, including model serving, deployment, monitoring and observability.",
+    "responsibilities": [
+      "Automate build and deployment pipelines",
+      "Manage model-serving infrastructure",
+      "Develop observability and traffic routing",
+      "Optimise compute resources and platform stability"
+    ],
+    "applicationUrl": "https://jobs.lever.co/zimperium/f77ac05f-b87a-43ab-93d3-c2293b5400ef",
+    "applicationKind": "official_detail",
+    "referenceId": "f77ac05f-b87a-43ab-93d3-c2293b5400ef",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
     "id": "sasken-20221933",
     "title": "Lead Linux Kernel Engineer",
     "company": {
@@ -265,6 +449,44 @@
     "applicationUrl": "https://www.kpit.com/job-listing/?country=India&exp=&location=&show_all=1",
     "applicationKind": "official_listing",
     "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-principal-cloud-platform-engineer",
+    "title": "Principal Cloud Platform Engineer",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 12,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "Go",
+      "Python",
+      "AWS",
+      "GCP",
+      "Kubernetes",
+      "Terraform",
+      "Argo CD",
+      "Observability"
+    ],
+    "summary": "Lead the architecture of the shared cloud platform and developer tooling. Requires 12+ years in software engineering, including at least five in platform engineering, SRE, infrastructure or DevOps.",
+    "responsibilities": [
+      "Design resilient multi-region infrastructure",
+      "Build internal platform services and deployment tools",
+      "Improve reliability, security and resource efficiency",
+      "Lead incident response and mentor engineers"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/2eeaedae-6d0b-49d1-874d-1651e735e6e7",
+    "applicationKind": "official_detail",
+    "referenceId": "2eeaedae-6d0b-49d1-874d-1651e735e6e7",
     "verifiedOn": "2026-12-22",
     "applicationCheckedOn": "2026-12-22",
     "expiresOn": "2027-01-05"
@@ -700,6 +922,43 @@
     "expiresOn": "2027-01-05"
   },
   {
+    "id": "jumpcloud-senior-mobile-software-engineer-android",
+    "title": "Senior Mobile Software Engineer (Android), Identity & Security",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": 12,
+    "category": "Mobile Development",
+    "skills": [
+      "Android",
+      "Kotlin",
+      "Mobile Security",
+      "Authentication",
+      "OAuth",
+      "OIDC",
+      "CI/CD"
+    ],
+    "summary": "Develop native Android features for JumpCloud's mobile authentication and password management products.",
+    "responsibilities": [
+      "Implement secure authentication and credential storage",
+      "Build and maintain Android application features",
+      "Test, release and monitor mobile software",
+      "Collaborate with platform engineers"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/f6cf0d3c-f5f0-4140-9b47-36849bba00eb",
+    "applicationKind": "official_detail",
+    "referenceId": "f6cf0d3c-f5f0-4140-9b47-36849bba00eb",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
     "id": "sasken-20222492",
     "title": "Senior RTOS Engineer",
     "company": {
@@ -727,6 +986,80 @@
     "applicationUrl": "https://www.sasken.com/careers?country=ind",
     "applicationKind": "official_listing",
     "referenceId": "20222492",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "proofpoint-senior-software-engineer-r13403",
+    "title": "Senior Software Engineer",
+    "company": {
+      "id": "proofpoint",
+      "name": "Proofpoint",
+      "website": "https://www.proofpoint.com/",
+      "industry": "Cloud, email and data security",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 6,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "AWS",
+      "GCP",
+      "Azure",
+      "Python",
+      "Node.js",
+      "Microservices",
+      "Cloud Security"
+    ],
+    "summary": "Develop cloud and data security product features for large-scale SaaS environments. The listing requires at least six years developing software and three years working with public clouds.",
+    "responsibilities": [
+      "Develop software to model cloud infrastructure",
+      "Analyse security risks and vulnerabilities",
+      "Design scalable product services",
+      "Test and debug software components"
+    ],
+    "applicationUrl": "https://proofpoint.wd5.myworkdayjobs.com/en-US/ProofpointCareers/job/Bengaluru-India---Remote/Senior-Software-Engineer_R13403",
+    "applicationKind": "official_detail",
+    "referenceId": "R13403",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-senior-software-engineer-pam-iam",
+    "title": "Senior Software Engineer – Privileged Access Management (PAM/IAM)",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 8,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "C#",
+      ".NET",
+      "Go",
+      "REST APIs",
+      "AWS",
+      "Kubernetes",
+      "PostgreSQL"
+    ],
+    "summary": "Build scalable services and enterprise access-management features for the general-purpose security platform.",
+    "responsibilities": [
+      "Design secure backend and cross-platform components",
+      "Integrate privileged access controls",
+      "Improve testing and delivery automation",
+      "Troubleshoot production incidents"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
+    "applicationKind": "official_detail",
+    "referenceId": "0dce2d6a-7e11-40a3-bd2c-a96055f4ee12",
     "verifiedOn": "2026-12-22",
     "applicationCheckedOn": "2026-12-22",
     "expiresOn": "2027-01-05"
@@ -761,6 +1094,81 @@
     "applicationUrl": "https://www.tanla.com/job-info/soc-manager-tanla-group",
     "applicationKind": "official_detail",
     "referenceId": "",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-staff-engineer-cloud-platform",
+    "title": "Staff Engineer, Cloud Platform",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 10,
+    "experienceMax": null,
+    "category": "Cloud & DevOps",
+    "skills": [
+      "Go",
+      "Python",
+      "AWS",
+      "GCP",
+      "Terraform",
+      "Kubernetes",
+      "Datadog",
+      "Prometheus"
+    ],
+    "summary": "Develop platform observability, reliability and cloud resource cost optimisation. Requires 10+ years in software engineering, at least four in relevant infrastructure roles.",
+    "responsibilities": [
+      "Build and maintain observability tooling",
+      "Improve cloud resilience and incident response",
+      "Automate infrastructure provisioning with Terraform",
+      "Optimise cloud resource consumption"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/70b35b11-8ce1-4eea-a9fd-44f30fe617f5",
+    "applicationKind": "official_detail",
+    "referenceId": "70b35b11-8ce1-4eea-a9fd-44f30fe617f5",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "jumpcloud-staff-software-engineer-identity-ai",
+    "title": "Staff Software Engineer, Identity & AI Platform",
+    "company": {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "website": "https://jumpcloud.com/",
+      "industry": "Identity and device management",
+      "logo": ""
+    },
+    "location": "Bengaluru, India (Remote)",
+    "experienceMin": 10,
+    "experienceMax": null,
+    "category": "Software Engineering",
+    "skills": [
+      "Go",
+      "Kafka",
+      "Kubernetes",
+      "PostgreSQL",
+      "Redis",
+      "OAuth",
+      "OIDC"
+    ],
+    "summary": "Shape the distributed backend of the identity platform for users and AI agents. Requires experience leading multi-team architecture.",
+    "responsibilities": [
+      "Design event-driven and scalable backend services",
+      "Define data models for distributed workloads",
+      "Improve authentication and authorization infrastructure",
+      "Guide engineering teams on technical decisions"
+    ],
+    "applicationUrl": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
+    "applicationKind": "official_detail",
+    "referenceId": "b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2",
     "verifiedOn": "2026-12-22",
     "applicationCheckedOn": "2026-12-22",
     "expiresOn": "2027-01-05"
@@ -893,6 +1301,44 @@
     "applicationUrl": "https://jobs.ltts.com/job/Bangalore-Validation-Engineer/1371802766/",
     "applicationKind": "official_detail",
     "referenceId": "1371802766",
+    "verifiedOn": "2026-12-22",
+    "applicationCheckedOn": "2026-12-22",
+    "expiresOn": "2027-01-05"
+  },
+  {
+    "id": "trellix-vulnerability-management-engineer-jr0038063",
+    "title": "Vulnerability Management Engineer (AI Automation)",
+    "company": {
+      "id": "trellix",
+      "name": "Trellix",
+      "website": "https://www.trellix.com/",
+      "industry": "Enterprise cybersecurity",
+      "logo": ""
+    },
+    "location": "India (Remote)",
+    "experienceMin": 5,
+    "experienceMax": null,
+    "category": "Cybersecurity",
+    "skills": [
+      "Python",
+      "Vulnerability Management",
+      "Cloud Security",
+      "AI Automation",
+      "Docker",
+      "Kubernetes",
+      "CVSS",
+      "LangChain"
+    ],
+    "summary": "Improve security vulnerability management and automate detection, validation and remediation workflows across cloud and application environments.",
+    "responsibilities": [
+      "Assess vulnerabilities and prioritise technical remediation",
+      "Automate security analysis and ticket workflows",
+      "Build reporting and governance tools",
+      "Work with IT, DevOps and engineering teams"
+    ],
+    "applicationUrl": "https://trellix.wd1.myworkdayjobs.com/enterprisecareers/job/Remote-India/Vulnerability-Management-Engineer--AI-Automation-_JR0038063",
+    "applicationKind": "official_detail",
+    "referenceId": "JR0038063",
     "verifiedOn": "2026-12-22",
     "applicationCheckedOn": "2026-12-22",
     "expiresOn": "2027-01-05"
