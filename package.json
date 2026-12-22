@@ -4,10 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "node scripts/publish-jobs.mjs && vite",
+    "build": "node scripts/publish-jobs.mjs && tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "jobs:publish": "node scripts/publish-jobs.mjs",
+    "jobs:test": "node --test scripts/job-data.test.mjs"
   },
   "dependencies": {
     "lucide-react": "^1.69.0",
