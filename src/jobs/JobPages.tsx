@@ -35,46 +35,68 @@ function useCurrentJobs(){
   useEffect(()=>{const refresh=()=>setJobs(currentJobs());const timer=window.setInterval(refresh,60_000);window.addEventListener('focus',refresh);return()=>{window.clearInterval(timer);window.removeEventListener('focus',refresh);};},[]);
   return jobs;
 }
+function initialFilter(name:string) {
+  return new URLSearchParams(window.location.search).get(name)?.trim() || '';
+}
+const normaliseLocation = (text:string) => text.toLowerCase().replace(/bangalore/g,'bengaluru').replace(/gurgaon/g,'gurugram').trim();
+
 function JobDirectory() {
   const jobs=useCurrentJobs();
-  const [query,setQuery]=useState('');
-  const [experience,setExperience]=useState('');
-  const [location,setLocation]=useState('');
-  const [category,setCategory]=useState('');
-  const [company,setCompany]=useState('');
+  const [query,setQuery]=useState(()=>initialFilter('q'));
+  const [experience,setExperience]=useState(()=>initialFilter('experience'));
+  const [location,setLocation]=useState(()=>initialFilter('location'));
+  const [category,setCategory]=useState(()=>initialFilter('category'));
+  const [company,setCompany]=useState(()=>initialFilter('company'));
   const locations=useMemo(()=>Array.from(new Set(jobs.flatMap(j=>j.location.split(/\s*\/\s*/)))).sort(),[jobs]);
   const categories=useMemo(()=>Array.from(new Set(jobs.map(j=>j.category))).sort(),[jobs]);
   const companies=useMemo(()=>Array.from(new Map(jobs.map(j=>[j.company.id,j.company.name]))).sort((a,b)=>a[1].localeCompare(b[1])),[jobs]);
   const shown=useMemo(()=>jobs.filter(j=>{
     const matchText=[j.title,j.company.name,j.location,j.summary,j.category,...j.skills].join(' ').toLowerCase();
     const band=experienceOptions.find(e=>e.value===experience);
-    return query.trim().toLowerCase().split(/\s+/).every(q=>matchText.includes(q))&&(!band||j.experienceMin<=band.max&&(j.experienceMax??Infinity)>=band.min)&&(!location||j.location.split(/\s*\/\s*/).includes(location))&&(!category||j.category===category)&&(!company||j.company.id===company);
+    return query.trim().toLowerCase().split(/\s+/).every(q=>matchText.includes(q))&&(!band||j.experienceMin<=band.max&&(j.experienceMax??Infinity)>=band.min)&&(!location.trim()||normaliseLocation(j.location).includes(normaliseLocation(location)))&&(!category||j.category===category)&&(!company||j.company.id===company);
   }),[jobs,query,experience,location,category,company]);
+  useEffect(()=>{
+    const params=new URLSearchParams();
+    Object.entries({q:query.trim(),location:location.trim(),experience,category,company}).forEach(([key,value])=>{if(value)params.set(key,value);});
+    const next='/jobs'+(params.size?'?'+params.toString():'');
+    if(window.location.pathname+window.location.search!==next)window.history.replaceState(window.history.state,'',next);
+  },[query,location,experience,category,company]);
   const reset=()=>{setQuery('');setExperience('');setLocation('');setCategory('');setCompany('');};
-  const filtered=!!(query||experience||location||category||company);
+  const filtered=!!(query.trim()||experience||location.trim()||category||company);
   return <div className="jobs-page">
-    <section className="jobs-hero"><div className="container jobs-hero-content">
-      <a href="/#home" className="jobs-back"><ArrowLeft size={16} aria-hidden="true"/> Home</a>
-      <h1>Explore Career<br className="jobs-mobile-break"/> <span>Opportunities.</span></h1>
-      <p>Discover IT and technology vacancies screened by Amanah Careers for halal employment. Find the right opportunity and prepare before you apply.</p>
-      <div className="jobs-hero-note"><ShieldCheck size={18} aria-hidden="true"/> Only verified opportunities are listed.</div>
+    <section className="jobs-hero jobs-directory-hero"><div className="container jobs-hero-content">
+      <a href="/#find-jobs" className="jobs-back"><ArrowLeft size={16} aria-hidden="true"/> Back to Home</a>
+      <h1>Verified <span>Halal Jobs.</span></h1>
+      <p>Browse technology opportunities reviewed by Amanah Careers, and prepare before applying through the original vacancy platform.</p>
     </div></section>
-    <section className="container jobs-content" aria-label="Job opportunities">
-      {jobs.length>0?<><div className="jobs-search-panel">
-        <label className="jobs-search-label"><Search size={20} aria-hidden="true"/><span className="jobs-sr-only">Search jobs</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search job title, company or skill"/>{query&&<button type="button" className="jobs-clear-search" onClick={()=>setQuery('')} aria-label="Clear search"><X size={18}/></button>}</label>
-        <div className="jobs-filters">
+    <section className="container jobs-content" aria-label="Verified halal job opportunities">
+      <div className="jobs-search-panel">
+        <div className="jobs-search-main">
+          <label className="jobs-search-label"><Search size={20} aria-hidden="true"/><span className="jobs-sr-only">Search jobs</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search job title, company or skill"/>{query&&<button type="button" className="jobs-clear-search" onClick={()=>setQuery('')} aria-label="Clear search"><X size={18}/></button>}</label>
+          <label className="jobs-search-label"><MapPin size={20} aria-hidden="true"/><span className="jobs-sr-only">Location</span><input value={location} onChange={e=>setLocation(e.target.value)} placeholder="City or location" list="directory-job-locations"/>{location&&<button type="button" className="jobs-clear-search" onClick={()=>setLocation('')} aria-label="Clear location"><X size={18}/></button>}</label>
+          <datalist id="directory-job-locations">{locations.map(l=><option key={l} value={l}/>)}</datalist>
+        </div>
+        <div className="jobs-filters jobs-directory-filters">
           <label><span>Experience</span><select value={experience} onChange={e=>setExperience(e.target.value)}><option value="">All experience levels</option>{experienceOptions.map(e=><option key={e.value} value={e.value}>{e.label}</option>)}</select></label>
-          <label><span>Location</span><select value={location} onChange={e=>setLocation(e.target.value)}><option value="">All locations</option>{locations.map(l=><option key={l}>{l}</option>)}</select></label>
           <label><span>Job category</span><select value={category} onChange={e=>setCategory(e.target.value)}><option value="">All categories</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label>
           <label><span>Company</span><select value={company} onChange={e=>setCompany(e.target.value)}><option value="">All companies</option>{companies.map(([id,name])=><option key={id} value={id}>{name}</option>)}</select></label>
         </div>
-      </div><div className="jobs-results"><p aria-live="polite"><strong>{shown.length}</strong> {shown.length===1?'opportunity':'opportunities'}{filtered?' found':' available'}</p>{filtered&&<button className="jobs-reset" onClick={reset}><SlidersHorizontal size={15}/> Clear filters</button>}</div>
-      {shown.length?<div className="jobs-grid">{shown.map(job=><JobCard key={job.id} job={job}/>)}</div>:<div className="jobs-empty"><Search size={30} aria-hidden="true"/><h2>No matching opportunities</h2><p>Try another search term or clear your filters.</p><button className="button button-secondary" onClick={reset}>Clear filters</button></div>}</>
-      :<div className="jobs-empty"><div className="jobs-empty-icon"><ShieldCheck size={34}/></div><h2>New opportunities coming soon.</h2><p>Verified vacancies will appear here as they become available. In the meantime, connect with our team for career support.</p><a className="button button-primary" href={siteConfig.forms.client} target="_blank" rel="noopener noreferrer">Explore Personalised Job Search <ArrowUpRight size={17}/></a></div>}
+      </div>
+      <div className="jobs-results"><p aria-live="polite"><strong>{shown.length}</strong> verified {shown.length===1?'opportunity':'opportunities'}{filtered?' found':' available'}</p>{filtered&&<button type="button" className="jobs-reset" onClick={reset}><SlidersHorizontal size={15}/> Clear filters</button>}</div>
+      {shown.length>0?<div className="jobs-grid">{shown.map(job=><JobCard key={job.id} job={job}/>)}</div>:
+        <div className="jobs-empty"><div className="jobs-empty-icon">{filtered?<Search size={30}/>:<ShieldCheck size={34}/>}</div>
+          <h2>{filtered?'No matching verified opportunities':'No verified opportunities available right now'}</h2>
+          <p>{filtered?'Try a different job title or location, or browse all available verified jobs.':'New verified opportunities will appear here as they become available. Please check back soon.'}</p>
+          {filtered?<a href="/jobs" className="button button-primary"><ShieldCheck size={18}/>View All Verified Halal Jobs <ArrowRight size={17}/></a>:<a href="/#find-jobs" className="button button-secondary"><ArrowLeft size={17}/>Back to job search</a>}
+        </div>}
     </section>
   </div>;
 }
 function ApplicationGuide({job}:{job:Job}) {
+  const isListing=job.applicationKind==='official_listing';
+  const isLinkedIn=job.applicationKind==='company_linkedin';
+  const applyLabel=isListing?'Find This Vacancy on Employer Site':isLinkedIn?'Apply on LinkedIn':'Apply for This Vacancy';
+  const applyNote=isListing?'This opens the employer’s official vacancy list. Search for '+(job.referenceId?'job ID '+job.referenceId:'“'+job.title+'”')+' to find the opportunity.':isLinkedIn?'Opens the original company-posted LinkedIn vacancy.':'Apply directly on the employer’s official application platform.';
   const subject=encodeURIComponent('Job feedback — '+job.title+' — '+job.company.name);
   const feedback=(answer:string)=>'mailto:'+siteConfig.contact.email+'?subject='+subject+'&body='+encodeURIComponent('Was this opportunity helpful? '+answer+'\nVacancy: '+job.title+'\nCompany: '+job.company.name+'\nApplication link: '+job.applicationUrl+'\n\nAdditional feedback: ');
   return <section className="jobs-guide" aria-labelledby="before-apply">
@@ -86,7 +108,7 @@ function ApplicationGuide({job}:{job:Job}) {
       <div className="jobs-help"><div className="jobs-help-top"><h3>Personalised resume assistance</h3><span className="jobs-free">100% free</span></div><p>Need help tailoring your resume for this role? Contact us for free personalised resume-building support.</p><a className="button button-secondary" href={siteConfig.contact.whatsapp} target="_blank" rel="noopener noreferrer"><MessageCircle size={17}/> Contact Us <ArrowUpRight size={16}/></a></div>
       <div className="jobs-help"><h3>Personalised job search support</h3><p>Find opportunities that match your skills, experience and career goals with our personalised career service.</p><a className="button button-secondary" href={siteConfig.forms.client} target="_blank" rel="noopener noreferrer">Explore Personalised Support <ArrowUpRight size={16}/></a></div>
     </div>
-    <div className="jobs-apply"><a className="button button-primary" href={job.applicationUrl} target="_blank" rel="noopener noreferrer">Apply for This Vacancy <ArrowUpRight size={19}/></a><p>Apply directly on the employer's official application platform.</p></div>
+    <div className="jobs-apply"><a className="button button-primary" href={job.applicationUrl} target="_blank" rel="noopener noreferrer">{applyLabel} <ArrowUpRight size={19}/></a><p>{applyNote}</p></div>
     <div className="jobs-feedback"><div><h3>Is this opportunity helpful?</h3><p>Send us feedback to improve your experience. Opens your email app.</p></div><div className="jobs-feedback-actions"><a href={feedback('Yes')} className="button button-secondary"><ThumbsUp size={17}/> Yes</a><a href={feedback('No')} className="button button-secondary"><ThumbsDown size={17}/> No</a></div></div>
   </section>;
 }

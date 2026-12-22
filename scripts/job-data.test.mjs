@@ -25,7 +25,7 @@ test('incomplete human review blocks publication',()=>{
 });
 test('wrong host and invalid link blocked',()=>{
   assert.throws(()=>buildPublishedJobs([company],[{...job,application_url:'https://example.com.evil.test/role'}],today),/allowed official/);
-  assert.throws(()=>buildPublishedJobs([company],[{...job,application_url:'javascript:alert(1)'}],today),/allowed official/);
+  assert.throws(()=>buildPublishedJobs([company],[{...job,application_url:'javascript:alert(1)'}],today),/missing or invalid/);
 });
 test('expired and stale application checks are hidden',()=>{
   assert.deepEqual(buildPublishedJobs([company],[{...job,closing_date:'2026-12-21'}],today),[]);
@@ -36,3 +36,15 @@ test('date and range validation',()=>{
   assert.throws(()=>buildPublishedJobs([company],[{...job,experience_min:'5',experience_max:'2'}],today),/experience range/);
 });
 test('duplicate job IDs blocked',()=>assert.throws(()=>buildPublishedJobs([company],[job,job],today),/duplicate job ID/));
+
+test('official listing fallback is labelled, not treated as direct',()=>{
+  const listing={...job,source_kind:'official_listing',source_url:'https://example.com/careers',application_url:'https://example.com/careers',direct_application_confirmed:'no'};
+  assert.equal(buildPublishedJobs([company],[listing],today)[0].applicationKind,'official_listing');
+  assert.throws(()=>buildPublishedJobs([company],[{...listing,direct_application_confirmed:'yes'}],today),/must not be described/);
+});
+test('company-posted LinkedIn link is original listing and not an employer domain',()=>{
+  const link='https://in.linkedin.com/jobs/view/test-role-123456';
+  const post={...job,source_kind:'company_linkedin',source_url:link,application_url:link};
+  assert.equal(buildPublishedJobs([company],[post],today)[0].applicationKind,'company_linkedin');
+  assert.throws(()=>buildPublishedJobs([company],[{...post,application_url:'https://linkedin.com.evil.test/jobs/view/test-role'}],today),/original company LinkedIn/);
+});

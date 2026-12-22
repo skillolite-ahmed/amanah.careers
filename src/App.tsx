@@ -6,6 +6,7 @@ import { Approach } from './components/Approach';
 import { Values } from './components/Values';
 import { Payment, EarlyAccess } from './components/EarlyAccess';
 import { JobsPage } from './jobs/JobPages';
+import { HomeJobSearch } from './jobs/HomeJobSearch';
 import { Footer } from './components/Footer';
 
 export default function App() {
@@ -16,9 +17,10 @@ export default function App() {
     <>
       <a className="skip-link" href="#main-content">Skip to content</a>
       <Navbar />
-      <main id="main-content" data-amanah-release="v4-jobs-directory">
+      <main id="main-content" data-amanah-release="v5-home-job-search">
         {isJobs ? <JobsPage id={jobId} /> : <>
         <Hero />
+        <HomeJobSearch />
         <Purpose />
         <Approach />
         <ActionKit />

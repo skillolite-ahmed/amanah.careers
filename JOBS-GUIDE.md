@@ -2,17 +2,17 @@
 
 ## What has been added
 
-- Explore Jobs in the desktop/mobile navigation, homepage and footer.
+- A prominent job-title/skill/company and location search immediately after the homepage hero, plus Explore Jobs in the desktop/mobile navigation and footer. All search and browse links go to the directory, not the support form.
 - `/jobs`: public directory with search and experience, location, category and company filters.
-- `/jobs/<job-id>`: a page for each published opportunity with a role summary, responsibilities, skills, experience, location, screening date, resume tips, free resume assistance, personalised job search support, direct application and feedback.
+- `/jobs/<job-id>`: a page for each published opportunity with a role summary, responsibilities, skills, experience, location, screening date, resume tips, free resume assistance, personalised job search support, original vacancy application links and feedback.
 - The existing homepage, Action Kit, contact destinations, services and payment model remain intact.
 - Feedback opens the user's mail app with a prefilled message; it does not automatically submit or store analytics. The user must send the email. No backend, paid database, authentication or automated scraping has been added.
 
-## Important: why the first directory is empty
+## Initial publication: 27 approved vacancies
 
-The founder approved 27 **preliminary** leads for final verification. Human company/role verification and current application availability have not been confirmed for them. The separate private `Amanah-Shortlist-27.csv` has all 27 leads, research URLs, available job details and verification questions. It is a research worksheet, not a list of halal-verified vacancies. Some summaries and skills are paraphrased from earlier research, some sources are indexed descriptions or LinkedIn postings, and some job-level links are not yet available. Check the full live job description and exact application URL before approval.
+Ahmed Suhail confirmed the final publication approval for the 27 selected vacancies on 22 December 2026. The six employers and the 27 vacancies are included in the CSV files, with company and role screening and availability dates based on that confirmation. The app does not claim independent religious certification or independently recheck all live applications. Check the actual assigned duties, source JD and listing availability regularly. The directory displays only verified and in-date records.
 
-The public file `data/vacancies.csv` starts with **only its header**. No shortlisted, pending, rejected, closed or expired role gets a public card or Halal Verified badge. An empty page is the intended behavior, not a problem. Do not upload the separate internal shortlist to the website or a public repository.
+There are 19 job-specific official employer links, four original company-posted LinkedIn job links, and four official employer career-listing links (three Sasken and one KPIT). The four listing-only buttons tell users to locate the specific job by title or reference ID. Replace these with exact job-specific links as soon as you obtain them. No pending-screening vacancies are included in the initial release.
 
 ## Where your files live
 
@@ -31,7 +31,7 @@ Use UTF-8 CSV files. You can edit them in Excel, Google Sheets or LibreOffice. P
 
 ## 1. Add or verify a company
 
-Open `data/companies.csv`. The six prospective companies from your approved shortlist are already listed, but their verification fields are intentionally blank.
+Open `data/companies.csv`. The six approved companies are already listed, with the founder’s confirmation recorded.
 
 For a new company, add a row. Fill the following columns:
 
@@ -52,12 +52,12 @@ Do not fill verification dates or reviewer fields until human verification is co
 
 ## 2. Add a vacancy after final verification
 
-Open the private shortlist CSV in your spreadsheet app. Review each lead individually:
+Open your private research worksheet or the official vacancy page. Review each new lead individually:
 
 1. Open the official company careers page; check that the role is still accepting applications.
 2. Confirm the correct employer, location, job ID, experience range and actual responsibilities. Resolve conflicting experience ranges.
 3. Complete company and role-level halal employment screening. Obtain advisor guidance if required, and resolve uncertain project/client exposures. This is a human decision, not automatic.
-4. Confirm a job-specific official employer application link. LinkedIn leads and generic listing pages are evidence, not the final application URL unless the employer officially uses that portal and a specific link is confirmed. Add an authorised application host to the company master when needed.
+4. Prefer an exact job-specific official employer application link. If the employer has posted the job on LinkedIn, use that original job-specific posting. If the original official listing is the only available route, check that the exact vacancy is still listed and supply its reference ID or exact title. The UI clearly labels listing-only links. Add an authorised application host to the company master when needed.
 5. Copy **only the approved row** from the shortlist to `data/vacancies.csv`. If manually adding a row, use the same columns. Do not copy the private notes if they contain confidential information.
 6. Update the fields below with actual checked information. Use concise original summaries, not copied job advertisements. Separate skills and responsibilities using a pipe character (`|`).
 
@@ -74,8 +74,8 @@ Open the private shortlist CSV in your spreadsheet app. Review each lead individ
 | summary | Short paraphrased job description. |
 | responsibilities | Brief responsibilities separated by pipes. |
 | source_url | Link to JD evidence (HTTPS). |
-| application_url | Confirmed job-specific official application page (HTTPS). |
-| source_kind | official_detail, official_listing, or company_linkedin, for internal evidence context. |
+| application_url | Confirmed job-specific official application page, original company-posted LinkedIn job, or official employer vacancy listing (HTTPS). |
+| source_kind | official_detail = exact employer link; official_listing = official vacancy list; company_linkedin = original company-posted LinkedIn job. |
 | reference_id | Official job/requisition ID if available. |
 | status | verified only after both company and role approval; closed to remove. Other accepted private workflow values: shortlisted, pending, rejected. |
 | verified_on | Actual completed human role-screening date, YYYY-MM-DD. |
@@ -83,10 +83,10 @@ Open the private shortlist CSV in your spreadsheet app. Review each lead individ
 | verification_notes | Short non-sensitive evidence reference confirming role approval. |
 | application_checked_on | Date a human checked that applications are accepted, YYYY-MM-DD. |
 | closing_date | Known closing date, YYYY-MM-DD; blank if employer does not publish one. |
-| direct_application_confirmed | Set yes after checking the direct employer-authorised job link. |
+| direct_application_confirmed | yes for a checked official_detail or company_linkedin job-specific link; no for an official_listing fallback. For fallbacks, source_url and application_url must match. |
 | review_notes | Optional private workflow notes; avoid putting confidential information into a public repository. |
 
-The file must be saved as UTF-8 CSV. The generator prevents a verified row with missing approval evidence, invalid dates, invalid experience ranges, incorrect company links or unconfirmed application links from publishing. A validation error blocks the build; correct the named row and retry.
+The file must be saved as UTF-8 CSV. The generator prevents a verified row with missing approval evidence, invalid dates, invalid experience ranges, incorrect company links or invalid link types from publishing. A validation error blocks the build; correct the named row and retry.
 
 ## 3. Keep listing availability current
 
@@ -101,10 +101,10 @@ To edit an existing vacancy, locate its ID and change the necessary fields, not 
 Keep the existing GitHub repository and Vercel project.
 
 1. Download the updated website ZIP, extract it, and open the inner project folder (the one containing package.json).
-2. Create a new branch from your current production branch in GitHub (example: jobs-directory).
+2. Use your existing job-directory feature branch, or create one from the current production branch if it does not exist (example: feature/halal-job-directory).
 3. Replace/add project files using the same paths. Do not overwrite the .git folder. Do not upload node_modules, dist, the private shortlist, confidential evidence, credentials or other private data.
 4. Commit the website update on that branch.
-5. Open the Vercel preview and navigate to /jobs. With no verified data it should show the empty state, not a list of pending jobs. The release marker is v4-jobs-directory.
+5. Open the Vercel preview and navigate to /jobs. The preview should show the homepage search and 27 approved opportunities (while the approval/check dates remain current). Test a search with no matches: it must provide a link to browse all verified jobs. The release marker is v5-home-job-search.
 6. After approving one or more roles, update the two CSV files, commit them and review the generated Vercel preview again. Check the role title, skills, experience, Halal Verified badge, official link, resume help, support link and feedback.
 7. Merge only when satisfied. Vercel then deploys to your existing domain. No domain, DNS or billing change is required.
 
@@ -130,7 +130,7 @@ No new runtime library or paid service is needed.
 
 ## 6. FAQ
 
-**Can I just upload the 27 shortlisted jobs?** No. They require the necessary checks. Approval to proceed is not final screening or confirmation of availability.
+**Are the 27 included?** Yes. They are included based on the founder’s final approval. Any new vacancy requires company and role screening and a current availability check before publication.
 
 **Why are logos blank?** No company logo files were provided; a neutral building icon appears rather than guessing or using an unverified logo. Add approved assets later as described above.
 
@@ -138,4 +138,4 @@ No new runtime library or paid service is needed.
 
 **How is feedback received?** Yes/No opens an email draft addressed to the existing official contact email, including the opportunity details. The user must press send. There is no automatic feedback database or submission counter in this MVP.
 
-**Why is the directory empty on first deployment?** No verified records have been supplied. Once complete, verified rows pass the publication checks and appear automatically.
+**Why could the directory become empty?** All records may be closed or outside the 14-day availability-check window. Recheck the actual opportunities and update the dates only for roles that remain available.

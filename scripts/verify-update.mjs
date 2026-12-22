@@ -11,7 +11,7 @@ const checks = [
   ],
 
   ['Release marker in rendered App', () =>
-    read('src/App.tsx').includes('data-amanah-release="v4-jobs-directory"')
+    read('src/App.tsx').includes('data-amanah-release="v5-home-job-search"')
   ],
 
   ['Action Kit mounted after services', () =>
