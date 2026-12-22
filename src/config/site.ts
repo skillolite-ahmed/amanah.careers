@@ -35,10 +35,11 @@ export const siteConfig = {
 
   // Navigation Links
   navItems: [
-    { label: 'About Us', href: '#purpose' },
-    { label: 'Services', href: '#approach' },
-    { label: 'How It Works', href: '#values' },
-    { label: 'Payment Model', href: '#payment-model' },
+    { label: 'Explore Jobs', href: '/jobs' },
+    { label: 'About Us', href: '/#purpose' },
+    { label: 'Services', href: '/#approach' },
+    { label: 'How It Works', href: '/#values' },
+    { label: 'Payment Model', href: '/#payment-model' },
   ] as NavItem[],
 
   // Brand Color Palette (Hex Codes)
