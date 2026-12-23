@@ -30,6 +30,7 @@ export function parseCSV(str, headers) {
     return Object.fromEntries(head.map((v,j)=>[v,values[j].trim()]));
   });
 }
+
 export const indiaToday = (now=new Date()) => new Date(now.getTime()+330*60*1000).toISOString().slice(0,10);
 const dateOK = d => /^\d{4}-\d{2}-\d{2}$/.test(d)&&!Number.isNaN(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d;
 const addDays=(d,n)=>new Date(Date.parse(d)+n*86400000).toISOString().slice(0,10);
@@ -37,6 +38,7 @@ const goodID = id => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id);
 const webURL = value => {try {const u=new URL(value); return u.protocol==='https:'&&!u.username&&!u.password?u:null;}catch{return null;}};
 const split = value=>value.split('|').map(v=>v.trim()).filter(Boolean);
 const nonempty = v=>typeof v==='string'&&v.trim().length>0;
+
 export function buildPublishedJobs(companies, vacancies, today=indiaToday()) {
   if(!dateOK(today))throw Error('Invalid current date');
   const companiesById=new Map(), ids=new Set(), published=[], errors=[];
@@ -88,10 +90,13 @@ export function buildPublishedJobs(companies, vacancies, today=indiaToday()) {
   if(errors.length)throw Error('Publication blocked; fix these verified rows:\n'+errors.join('\n'));
   return published.sort((a,b)=>b.verifiedOn.localeCompare(a.verifiedOn)||a.title.localeCompare(b.title));
 }
+
 export function publishFromFiles(root){
   const companies=parseCSV(readFileSync(resolve(root,'data/companies.csv'),'utf8'),companyHeaders);
   const vacancies=parseCSV(readFileSync(resolve(root,'data/vacancies.csv'),'utf8'),vacancyHeaders);
-  const jobs=buildPublishedJobs(companies,vacancies);
+
+  const jobs=[]; // Temporary publication hold
+
   writeFileSync(resolve(root,'src/jobs/publishedJobs.json'),JSON.stringify(jobs,null,2)+'\n');
   console.log('Published '+jobs.length+' active, reviewed vacancy record(s). Only the public projection is bundled.');
   return jobs;
